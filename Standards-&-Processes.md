@@ -15,7 +15,24 @@
 - Standup is held in person during class
 
 ### Gitflow
-- To Do
+
+#### Branches
+- **main** - The current release of the application
+- **develop** - Working and finished features
+    - It is merged into **main** at the end of a sprint
+    - Frequently merge this branch into your feature branch
+    - **ALWAYS** merge this branch into your feature branch before making a pull request
+        - This ensures your branch is up to date with develop
+- **test** - Deploys to the testing environment
+    - **NEVER** merge this branch into any other branch
+- **feature branches** - An individual feature branch is generally created for every issue/userstory
+    - Created/branched from **develop**
+
+[Gitflow Diagram Draw.io file](https://github.com/ChrispyPeaches/FocusFriends/files/13867808/FocusFriends.Gitflow.Diagram.zip)
+
+![FocusFriends Gitflow Diagram drawio](https://github.com/ChrispyPeaches/FocusFriends/assets/26045099/e585305d-664f-4374-b087-606d6776724b)
+
+
 ### End of Sprint Routine
 - Pull requests will stop being reviewed at ____
 - A release will be created at ____ before Sprint Retrospective
