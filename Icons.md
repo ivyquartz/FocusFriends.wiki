@@ -12,7 +12,7 @@ Icons in the FocusApp application are a collection of Unicode escape sequence pr
 ```
 FocusApp.Resouces.FontAwesomeIcons.{IconPack}.{IconName}
 ```
-#### Example
+#### Examples
 ```
 using FocusApp.Resources.FontAwesomeIcons
 
@@ -20,7 +20,13 @@ using FocusApp.Resources.FontAwesomeIcons
 
 new Label
 {
-    Text = SolidIcons.Anchor
+    Text = SolidIcons.Anchor,
+    FontFamily = nameof(SolidIcons)
+},
+new Label
+{
+    Text = SolidIcons.Anchor,
+    FontFamily = nameof(LineArtIcons)
 }
 
 ...
