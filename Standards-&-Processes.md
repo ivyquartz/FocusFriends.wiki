@@ -32,10 +32,13 @@
 
 ![FocusFriends Gitflow Diagram drawio](https://github.com/ChrispyPeaches/FocusFriends/assets/26045099/e585305d-664f-4374-b087-606d6776724b)
 
-
 ### End of Sprint Routine
 - The day before a retrospective
     - Pull requests submitted after **10 AM** will not be considered for this sprint
     - A release will be created at **6 PM** before Sprint Retrospective
         - The release process involves merging develop into main
         - After this, pull requests will no longer be merged for this sprint
+
+### CI Flow
+- Whenever a there's a push to a branch, Github Actions will be automatically run to build FocusAPI and FocusApp (using android framework)
+    - These will be used as status checks on pull requests so reviewers won't need to build the projects manually
