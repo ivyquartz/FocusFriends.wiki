@@ -34,6 +34,8 @@
 
 
 ### End of Sprint Routine
-- Pull requests will stop being reviewed at ____
-- A release will be created at ____ before Sprint Retrospective
-    - After this, pull requests will no longer be merged for this sprint
+- The day before a retrospective
+    - Pull requests submitted after **10 AM** will not be considered for this sprint
+    - A release will be created at **6 PM** before Sprint Retrospective
+        - The release process involves merging develop into main
+        - After this, pull requests will no longer be merged for this sprint
