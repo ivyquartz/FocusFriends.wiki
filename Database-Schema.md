@@ -1,4 +1,4 @@
-# Database Schema
+# Overall Schema
 ![FocusFriendsLocalDB drawio](https://github.com/ChrispyPeaches/FocusFriends/assets/80427077/22683f2c-26ed-4a3a-bfc7-e0f670c1ddf6)
 
 # Components
