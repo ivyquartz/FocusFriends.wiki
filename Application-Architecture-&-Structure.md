@@ -12,6 +12,7 @@
     - **Social** holds all views in the Social tab.
 - **`MainPage.cs`** holds the navigation and enables Hot Reload functionality for the application.
     - It is the only Content Page in the application
+    - Tab navigation is handled by Sharpnado.Tabs' with a `TabHostView` holding the tab buttons and a `ViewSwitcher` displaying the selected tab's view
 
 ### Hot Reload
 Hot reload functionality is not enabled by default for C# Markup Maui apps, but there are ways to enable it. The method used in the FocusApp project creates two events, a ClearCache event and an UpdateApplication event, both of which are triggered by a hot reload. This is powered by Maui's `MetadataUpdateHandlerAttribute`.
