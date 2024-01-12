@@ -45,6 +45,9 @@ Example of a Command Handler:
 ### Code Execution From API Controller
 - When calling a method defined in the manner above, all that is necessary is to call "await _mediator.Send(CommandOrQuery)" from a controller that has access to the mediator.
 - It is best practice to keep controller code minimal, and do as much processing as possible within easily testable units of code.
+Example of API controller code:
+<img width="550" alt="Screen Shot 2024-01-11 at 8 57 50 PM" src="https://github.com/ChrispyPeaches/FocusFriends/assets/63073663/b836c572-1e5a-4f65-9290-f6d6bd095456">
+
 
 # File Structure
 - Methods utilized by the MediatoR that do transactions with the database are stored in FocusAPI/Methods/\<ModelType\>. Ensure that newly created methods are located within a subfolder named after the datatype of focus for the method.
