@@ -18,7 +18,7 @@ All methods need:
 - !!NOTE!! Commands are used whenever the target method writes to the database.
 <img width="358" alt="Screen Shot 2024-01-11 at 7 26 10 PM" src="https://github.com/ChrispyPeaches/FocusFriends/assets/63073663/a6c5dd44-1fd2-4c6e-8a14-7c253a8a7b87">
 
-- When defining the Command, if no data is returned from the function ensure that the newly created query class inherits from the type "IRequest<Unit>"
+- When defining the Command, if no data is returned from the function ensure that the newly created query class inherits from the type "IRequest\<Unit\>"
 
 ### Validator Definition
 - 
