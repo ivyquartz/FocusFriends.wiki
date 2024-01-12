@@ -27,10 +27,25 @@ All methods need:
 - When defining the Validator ensure that the newly created Validator class inherits from the type "AbstractValidator\<QueryOrCommandType\>"
 
 ### Handler Definition
-- 
+- Handlers are the methods targeted by the mediator. The mediator uses the Command or Query fed to its Send method to find the requested handler and execute the appropriate code.
+- Before creating the Handler, wrap the Handler class in a class whose name defines the purpose of the Handler.
+- When defining Handlers, ensure the Handler class inherits from "IRequestHandler\<CommandOrQuery, ModelThatIsReturned\>"
+
+Example of a Query Handler:
+<img width="750" alt="Screen Shot 2024-01-11 at 7 28 46 PM" src="https://github.com/ChrispyPeaches/FocusFriends/assets/63073663/6f03b7db-da98-4183-ae2e-78987fbb2a85">
+
+- Note that the Handler is wrapped within the GetUser class, and that the Handler class itself inherits from "IRequestHandler\<GetUserQuery, UserModel\>". This means that the handler takes in a GetUserQuery, and will return a UserModel.
+
+Example of a Command Handler:
+<img width="770" alt="Screen Shot 2024-01-11 at 7 28 14 PM" src="https://github.com/ChrispyPeaches/FocusFriends/assets/63073663/b661e7f9-251b-4e90-9dde-20a363115cd5">
+
+- Note that the Handler is wrapped within the CreateUser class, and that the Handler class itself inherits from "IRequestHandler\<CreateUserCommand, Unit\>". This means that the handler takes in a CreateUserCommand, and will return nothing after execution.
 
 # Method Execution
 ### Code Execution From API Controller
-- When 
+- When calling a method defined in the manner above, all that is necessary is to call "await _mediator.Send(CommandOrQuery)" from a controller that has access to the mediator.
+- It is best practice to keep controller code minimal, and do as much processing as possible within easily testable units of code.
 
 # File Structure
+- Methods utilized by the MediatoR that do transactions with the database are stored in FocusAPI/Methods/\<ModelType\>. Ensure that newly created methods are located within a subfolder named after the datatype of focus for the method.
+- Commands, Queries, and Validators are defined within the FocusCore project, and share the same document structure as the methods.
