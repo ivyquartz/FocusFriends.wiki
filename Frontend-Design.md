@@ -21,7 +21,7 @@ See the Social View in application for example
 # Pages
 - **`MainPage.cs`** holds the navigation and enables Hot Reload functionality for the application.
     - It is the only Content Page in the application
-    - Tab navigation is handled by Sharpnado.Tabs' with a `TabHostView` holding the tab buttons and a `ViewSwitcher` displaying the selected tab's view
+    - Tab navigation is handled by Sharpnado.Tabs with a `TabHostView` holding the tab buttons and a `ViewSwitcher` displaying the selected tab's view
 
 ## Social Page
 This page uses a grid layout consisting of 4 rows and 2 columns. The top row is reserved for the header and user profile picture. This page features a list view populated by the user's currently focused friends (Currently Placeholder).
