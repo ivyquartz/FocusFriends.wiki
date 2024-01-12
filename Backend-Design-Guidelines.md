@@ -18,10 +18,13 @@ All methods need:
 - !!NOTE!! Commands are used whenever the target method writes to the database.
 <img width="358" alt="Screen Shot 2024-01-11 at 7 26 10 PM" src="https://github.com/ChrispyPeaches/FocusFriends/assets/63073663/a6c5dd44-1fd2-4c6e-8a14-7c253a8a7b87">
 
-- When defining the Command, if no data is returned from the function ensure that the newly created query class inherits from the type "IRequest\<Unit\>"
+- When defining the Command, if no data is returned from the function, ensure that the newly created Command class inherits from the type "IRequest\<Unit\>"
 
 ### Validator Definition
-- 
+- !!NOTE!! Both Queries and Commands should have Validators with rules defined for them.
+<img width="490" alt="Screen Shot 2024-01-11 at 7 27 18 PM" src="https://github.com/ChrispyPeaches/FocusFriends/assets/63073663/370ccf4d-8612-487c-a010-9368197cd8db">
+
+- When defining the Validator ensure that the newly created Validator class inherits from the type "AbstractValidator\<QueryOrCommandType\>"
 
 ### Handler Definition
 - 
