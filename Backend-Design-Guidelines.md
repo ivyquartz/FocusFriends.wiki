@@ -11,7 +11,7 @@ All methods need:
 - !!NOTE!! Queries are used whenever the target method reads from the database, but does not write to the database.
 <img width="374" alt="Screen Shot 2024-01-11 at 7 26 33 PM" src="https://github.com/ChrispyPeaches/FocusFriends/assets/63073663/fddc8552-c125-45e4-b57e-a84ae0fb713f">
 
-- When defining the Query, ensure that the newly created query class inherits from the type "IRequest<ModelThatIsReturnedFromMethod>"
+- When defining the Query, ensure that the newly created query class inherits from the type "IRequest\<ModelThatIsReturnedFromMethod\>"
 
 
 ### Command Definition
