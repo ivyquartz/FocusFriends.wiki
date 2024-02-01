@@ -39,6 +39,6 @@ The timer screen offers motivation with a pet and an island, both of which will 
 - [ ] The timer duration is reset to the duration of the last focus session 
 - [ ] The app allows the user to start focusing
 
-#### Island & Pet Display
+### Island & Pet Display
 - [ ] Default island is shown
 - [ ] Default pet is shown on island
