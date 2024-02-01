@@ -9,8 +9,8 @@ Whenever the app is minimized the timer will remember the time that the app was 
 The timer switches between focus mode and break mode.
 - While the app is open either in the foreground or background, it will remember the duration of the user's last focus and break sessions and reset the timer to those durations when switching to those states.
 
-### Island & Pet Display
-The timer screen offers motivation with a pet and an island, both of which will be selectable.
+# Island & Pet Display
+The timer screen offers motivation with a pet and an island, both of which will be selectable. At the moment, a placeholder pet and island are shown
 
 # Manual Testing Checks
 
