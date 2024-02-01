@@ -8,7 +8,7 @@ When defining rows and columns we can use integer values to set the height of ro
 However, we can also use * (Defined as Star in C#) which allocates any remaining space not taken by defined values. 
 
 We can also use stars to divide into fractions. 
-Example: Rows.Define(2*, *) This creates 2 rows where  the 1st row takes 2/3 of the screen while the 2nd row takes 1/3 of the screen.
+Example: Rows.Define(Stars(2), Star) This creates 2 rows where  the 1st row takes 2/3 of the screen while the 2nd row takes 1/3 of the screen.
 
 Below is an example of defining 4 rows (One 80 unit high row and 3 evenly sized rows) and defining 2 columns (2 evenly sized columns)
 
@@ -19,9 +19,8 @@ To bind data to a listview in C# Markup, we must define our ItemSource and our D
 
 See the Social View in application for example
 # Pages
-- **`MainPage.cs`** holds the navigation and enables Hot Reload functionality for the application.
-    - It is the only Content Page in the application
-    - Tab navigation is handled by Sharpnado.Tabs with a `TabHostView` holding the tab buttons and a `ViewSwitcher` displaying the selected tab's view
+- **`AppShell.cs`** holds the navigation and enables Hot Reload functionality for the application.
+    - Tab navigation is handled by SimpleToolKit.SimpleShell with a `RootPageContainer` holding the navigation host and tab buttons
 
 ## Social Page
 This page uses a grid layout consisting of 4 rows and 2 columns. The top row is reserved for the header and user profile picture. This page features a list view populated by the user's currently focused friends (Currently Placeholder).
