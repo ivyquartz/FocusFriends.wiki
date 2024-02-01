@@ -12,22 +12,22 @@
 ## Pets
 - Local DB component of every pet within the app
 
-![image](https://github.com/ChrispyPeaches/FocusFriends/assets/80427077/efc7b724-ebb6-4c28-91d5-82d1419418b1)
+![image](https://github.com/ChrispyPeaches/FocusFriends/assets/80427077/6a1ae184-d8a1-4079-b1d2-fea0f0cdf16f)
 
 ## Badges
 - Local DB component of every badge within the app
 
-![image](https://github.com/ChrispyPeaches/FocusFriends/assets/80427077/43092fd7-738f-4ec7-86a8-8ed42bab1cc3)
+![image](https://github.com/ChrispyPeaches/FocusFriends/assets/80427077/0fa7a298-1b4b-4dbb-a621-2843c72482fb)
 
 ## UserPets
 - Cloud DB component that records which pets the user owns
 
-![image](https://github.com/ChrispyPeaches/FocusFriends/assets/80427077/ead36ecb-f2b4-48b1-9e49-615b2fd7e893)
+![image](https://github.com/ChrispyPeaches/FocusFriends/assets/80427077/79a8357f-4972-4e86-935b-0c0d8c106186)
 
 ## UserBadges
 - Cloud DB component that records which badges the user owns
 
-![image](https://github.com/ChrispyPeaches/FocusFriends/assets/80427077/4194dcf7-c5ac-44cc-a000-392b86b102b4)
+![image](https://github.com/ChrispyPeaches/FocusFriends/assets/80427077/532eceb7-0c49-4e01-a9f7-1275c64f5455)
 
 ## UserSessionHistory
 - Cloud DB component that records whenever the user starts another "Focus Session"
@@ -35,9 +35,9 @@
 ![image](https://github.com/ChrispyPeaches/FocusFriends/assets/80427077/c058a3d0-0966-4add-b91b-43d0b680c5f5)
 
 ## UserFriends
-- Cloud DB component that records each user that is connected and friends with the current user
+- Cloud DB component that records each user that is connected, status of friendship, and friends with the current user
 
-![image](https://github.com/ChrispyPeaches/FocusFriends/assets/80427077/586b2d8d-8cca-41cd-bdf0-5473b4cbd4b3)
+![image](https://github.com/ChrispyPeaches/FocusFriends/assets/80427077/b796c208-c84a-4589-aae7-0927227a5526)
 
 ## UserSettings (Local)
 - Local DB component that records user preferences and saves them when app closes
