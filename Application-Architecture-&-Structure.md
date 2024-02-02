@@ -21,4 +21,4 @@
 ### Hot Reload
 Hot reload functionality is not enabled by default for C# Markup Maui apps, but there are ways to enable it. The method used in the FocusApp project creates two events, a ClearCache event and an UpdateApplication event, both of which are triggered by a hot reload. This is powered by Maui's `MetadataUpdateHandlerAttribute`.
 
-- `MainPage.cs` subscribes to the `UpdateApplication` event and reloads the UI when the event is triggered
+- `AppShell.cs` needs to be reworked for the `UpdateApplication` event and reload the UI when the event is triggered
