@@ -18,6 +18,13 @@
 - The majority of tab and navigation logic is contained in `AppShell.cs`
 - Specific documentation and samples for SimpleToolKit.SimpleShell can be found here: https://github.com/RadekVyM/SimpleToolkit/tree/main/docs/SimpleToolkit.SimpleShell
 
+A simplified version of the visual structure is displayed below. However, our application lacks the "app bar" in the diagram
+
+![image](https://github.com/ChrispyPeaches/FocusFriends/assets/80854811/cc1f5a8f-ab63-4aba-8a83-45c995bccd33)
+
+The tab bar is persistent across all pages (although this can be changed) while pages are displayed in a navigation host which acts as a container for the current page. Navigation is performed by providing the desired route to a `GoToAsync` shell command
+
+
 ### Hot Reload
 Hot reload functionality is not enabled by default for C# Markup Maui apps, but there are ways to enable it. The method used in the FocusApp project creates two events, a ClearCache event and an UpdateApplication event, both of which are triggered by a hot reload. This is powered by Maui's `MetadataUpdateHandlerAttribute`.
 
