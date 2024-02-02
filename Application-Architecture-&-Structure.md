@@ -13,6 +13,11 @@
 - **`AppShell.cs`** holds the navigation and tab bar for the application.
     - Tab navigation is handled by SimpleToolKit.SimpleShell'
 
+### Simple Shell Breakdown
+- Simple Shell is a package provided by SimpleToolKit. It is built off of .NET Maui's standard Shell but provides containers to support additional customization and flexibility with the tab bar and page navigation.
+- The majority of tab and navigation logic is contained in `AppShell.cs`
+- Specific documentation and samples for SimpleToolKit.SimpleShell can be found here: https://github.com/RadekVyM/SimpleToolkit/tree/main/docs/SimpleToolkit.SimpleShell
+
 ### Hot Reload
 Hot reload functionality is not enabled by default for C# Markup Maui apps, but there are ways to enable it. The method used in the FocusApp project creates two events, a ClearCache event and an UpdateApplication event, both of which are triggered by a hot reload. This is powered by Maui's `MetadataUpdateHandlerAttribute`.
 
