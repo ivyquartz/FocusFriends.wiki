@@ -1,5 +1,5 @@
 # Overall Schema
-![DbSchemaV2](https://github.com/ChrispyPeaches/FocusFriends/assets/80427077/5acfaac0-3b9e-483e-bc4d-26cf594e6d38)
+![DbSchemaV3](https://github.com/ChrispyPeaches/FocusFriends/assets/80427077/37495fb8-6643-4f82-aa55-78f767eb994a)
 
 # Components
 
@@ -22,12 +22,12 @@
 ## UserPets
 - Cloud DB component that records which pets the user owns
 
-![image](https://github.com/ChrispyPeaches/FocusFriends/assets/80427077/79a8357f-4972-4e86-935b-0c0d8c106186)
+![image](https://github.com/ChrispyPeaches/FocusFriends/assets/80427077/c1acf761-f812-4634-a42e-d81af992c3a7)
 
 ## UserBadges
 - Cloud DB component that records which badges the user owns
 
-![image](https://github.com/ChrispyPeaches/FocusFriends/assets/80427077/532eceb7-0c49-4e01-a9f7-1275c64f5455)
+![image](https://github.com/ChrispyPeaches/FocusFriends/assets/80427077/d31a34ea-eeb7-4dc0-ba50-fa499e14307e)
 
 ## UserSessionHistory
 - Cloud DB component that records whenever the user starts another "Focus Session"
