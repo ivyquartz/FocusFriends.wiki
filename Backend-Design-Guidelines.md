@@ -1,4 +1,5 @@
-# Method Definition
+<details><summary><h1>Method Definition</h1></summary>
+
 - Defining a method within the application requires setup beyond creating a new file.
 
 ## Method Components
@@ -49,7 +50,11 @@ Example of a Command Handler:
 ### Example of API controller code:
 <img width="550" alt="Screen Shot 2024-01-11 at 8 57 50 PM" src="https://github.com/ChrispyPeaches/FocusFriends/assets/63073663/b836c572-1e5a-4f65-9290-f6d6bd095456">
 
+</details>
 
-# File Structure
+<details><summary><h1>File Structure</h1></summary>
+
 - Methods utilized by the MediatoR that do transactions with the database are stored in FocusAPI/Methods/\<ModelType\>. Ensure that newly created methods are located within a subfolder named after the datatype of focus for the method.
 - Commands, Queries, and Validators are defined within the FocusCore project, and share the same document structure as the methods.
+
+</details>
