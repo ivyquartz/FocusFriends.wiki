@@ -58,3 +58,22 @@ Example of a Command Handler:
 - Commands, Queries, and Validators are defined within the FocusCore project, and share the same document structure as the methods.
 
 </details>
+
+<details><summary><h1>Dependency Injection</h1></summary>
+
+## FocusApp
+### Pages
+The FocusApp's pages are automatically registered as Transients as long as they inherit the BasePage class
+```
+internal class TimerPage : BasePage
+```
+
+This pattern was inspired by [this guide on dependency injection](https://www.kaels-kabbage.com/posts/production-maui-app/#dependency-injection). The ViewModel transient registration was replaced with Page transient registration since the FocusApp essentially combines ViewModels and Pages.
+
+
+
+## FocusAPI
+
+
+</details>
+
