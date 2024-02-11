@@ -1,6 +1,10 @@
 ## Architecture Overview
 <img width="800px" src="https://github.com/ChrispyPeaches/FocusFriends/assets/26045099/45951af2-0c77-4b79-abd5-d995ce87e569"/>
 
+## Solution Dependency Overview
+
+![Screenshot 2024-02-10 234627](https://github.com/ChrispyPeaches/FocusFriends/assets/26045099/a64b97d2-3cf3-400f-8fa6-353443104751)
+
 
 <details><summary><h1>Application-Wide</h1></summary>
 
@@ -72,8 +76,17 @@ Example of a Command Handler:
 
 <details><summary><h1>FocusApp</h1></summary>
 
-<details><summary><h2>Folder Structure</h2></summary>
+<details><summary><h2>Project & Folder Structure</h2></summary>
 
+The FocusApp is broken into 3 projects to allow for entity framework migrations
+- **FocusApp.Client** holds the Maui app 
+- **FocusApp.Shared** holds the database models and context to be shared by `FocusApp.Client` and `FocusApp.Tools`
+- **FocusApp.Tools** exists solely as a target startup project for applying migrations to the FocusApp database context
+
+![image](https://github.com/ChrispyPeaches/FocusFriends/assets/26045099/1e003deb-371f-4076-9890-b64e7c621a4c)
+
+
+### Client Folder Structure
 ![image](https://github.com/ChrispyPeaches/FocusFriends/assets/26045099/9b760701-4819-4572-89d4-a56d5a1ea93f)
 - **Helpers** holds any services, classes, or functions. 
     - For example, a helper class that handles sending emails or a helper function that formats a date.
@@ -83,6 +96,10 @@ Example of a Command Handler:
     - **Social** holds all views in the Social tab.
 - **`AppShell.cs`** holds the navigation and tab bar for the application.
     - Tab navigation is handled by `SimpleToolKit.SimpleShell`
+
+### FocusApp.Shared Folder Structure
+- **Data** - Holds the database context
+- **Models** - Holds the database models
 
 </details>
 
@@ -131,5 +148,7 @@ Check under the FocusApp > Simple Shell Breakdown section of this document for m
 
 
 </details>
+
+
 
 </details>
