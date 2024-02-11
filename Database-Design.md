@@ -64,8 +64,10 @@
 ## Shared Schema
 
 For shared database schema between the FocusApp and FocusAPI, base models are defined inside of FocusCore that define the shared attributes of the models' properties and tables.
-Each inheriting model can:
 
+These base models define tables, their columns, their relationships to other tables, and all other database design information shared by both projects. This is done using Entity Framework Core mapping attributes, [(documentation about how to use these can be found here).](https://learn.microsoft.com/en-us/ef/core/modeling/relationships/mapping-attributes)
+
+To change a child model for a specific project, you can:
 - Add properties.
 - Modify existing properties
   - To modify a property of a child class, add the `new` modifier to the property and it will hide the base property.
