@@ -2,6 +2,10 @@
 
 ## Overall Schema
 
+### Schema Architecture
+![Database Schema Architecture drawio](https://github.com/ChrispyPeaches/FocusFriends/assets/26045099/748131ce-3cdd-49ec-b7d2-6590f7f0406d)
+
+### Base Schema
 ![DbSchemaV3](https://github.com/ChrispyPeaches/FocusFriends/assets/80427077/37495fb8-6643-4f82-aa55-78f767eb994a)
 
 <details><summary><h2>Components</h2></summary>
@@ -48,12 +52,6 @@
 - Cloud DB component that records each user that is connected, status of friendship, and friends with the current user
 
 ![image](https://github.com/ChrispyPeaches/FocusFriends/assets/80427077/b796c208-c84a-4589-aae7-0927227a5526)
-
-### UserSettings (Local)
-
-- Local DB component that records user preferences and saves them when app closes
-
-![image](https://github.com/ChrispyPeaches/FocusFriends/assets/80427077/dedcdfc7-acdd-4911-afa8-92a14c639000)
 
 </details>
 
