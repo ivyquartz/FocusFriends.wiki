@@ -1,13 +1,13 @@
 <details><summary><h1>Schema</h1></summary>
 
 #### Overall Architecture
-![Database Schema Architecture drawio](https://github.com/ChrispyPeaches/FocusFriends/assets/26045099/748131ce-3cdd-49ec-b7d2-6590f7f0406d)
+![Database Schema Architecture drawio](https://github.com/ChrispyPeaches/FocusFriends/assets/26045099/eac05b54-a906-4ce4-8ccd-595a33b3c89b)
 
 <details><summary><h2>Base</h2></summary>
 
 <details><summary><h3>EER Diagram</h3></summary>
 
-![Base Schema drawio](https://github.com/ChrispyPeaches/FocusFriends/assets/26045099/ceaadc1a-7928-4b6b-b413-b28ef69f63e2)
+![Base Schema drawio](https://github.com/ChrispyPeaches/FocusFriends/assets/26045099/abedc35b-4d0b-43d1-918d-abe2fb620bb9)
 
 </details>
 
@@ -78,6 +78,7 @@ Same as base
 
 1. DateTimeOffsets are not supported by SQLite, so columns representing this datatype are stored as UTC date times in string format as this is Microsoft's recommendation when working with Entity Framework.
 2. Guids are not supported by SQLite, so columns representing this datatype are stored as strings
+3. String maxlength limits are not supported by SQLite, so it is enforced by Entity Framework
 
 </details>
 
