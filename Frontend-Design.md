@@ -22,7 +22,6 @@ See the Social View in application for example
 - **`AppShell.cs`** holds the navigation and enables Hot Reload functionality for the application.
     - Tab navigation is handled by SimpleToolKit.SimpleShell with a `RootPageContainer` holding the navigation host and tab buttons
 
-## Social Page
-This page uses a grid layout consisting of 4 rows and 2 columns. The top row is reserved for the header and user profile picture. This page features a list view populated by the user's currently focused friends (Currently Placeholder).
-
-## Settings Page
+# Page Transitions
+- Tabbar transitions are set in `AppShell.cs`. Transitions to a page using a button are set in the button's onclick function.
+- The application uses platform specific transitions that are located in `Transitions.cs` and use simple toolkit resources.
