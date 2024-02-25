@@ -42,3 +42,6 @@
 ### CI Flow
 - Whenever a there's a push to a branch, Github Actions will be automatically run to build FocusAPI and FocusApp (using android framework)
     - These will be used as status checks on pull requests so reviewers won't need to build the projects manually
+
+### CD Flow
+This is discussed in the Test Environment Page
