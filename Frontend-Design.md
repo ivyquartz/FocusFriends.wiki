@@ -25,3 +25,8 @@ See the Social View in application for example
 # Page Transitions
 - Tabbar transitions are set in `AppShell.cs`. Transitions to a page using a button are set in the button's onclick function.
 - The application uses platform specific transitions that are located in `Transitions.cs` and use simple toolkit resources.
+
+# Popups
+- Popups are managed via the Popup Service found in `Helpers/PopupService.cs`. The service supports a popup stack with the accompanying features (showing/hiding popups)
+- Each popup is defined in a separate class that inherits from `BasePopup.cs` which allows all popups to be registered as transients in `MauiProgram.cs`.
+- The Popup Service is registered as a singleton allowing it to be injected in all pages. Popups can be called using the service like so: `_popupService.ShowPopup<ProfilePopupInterface>();`
