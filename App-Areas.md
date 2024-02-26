@@ -1,4 +1,5 @@
-## Shop
+
+<details><summary><h1>Shop</h1></summary>
 
 The shop page is where users can spend the currency they've gained from studying. They can choose to purchase Pets, App Sounds, and Furniture for their island studying experience.
 
