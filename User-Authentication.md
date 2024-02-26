@@ -1,1 +1,25 @@
-To be added
+# User Authentication/Authorization
+### Definition
+- Authentication is a process that verifies a user's identity.
+- Authorization is a process that verifies a user's permissions.
+
+# Auth0
+### Definition
+- Auth0 is a package/3rd party service that facilitates the process of user identity verification and authentication.
+
+### How is this implemented?
+- The once the app is launched, the user is prompted with a page that says "Login/Signup" or the option to skip this process and "Continue without Login"
+![image](https://github.com/ChrispyPeaches/FocusFriends/assets/80427077/d8a0977a-d5ee-4f5e-a55b-141201fdfa19)
+- Once the user taps on "Login/Setup", Auth0 redirects the users to a webpage for authentication.
+- The user is able to use Email/Password authentication, or Google SSO.
+![image](https://github.com/ChrispyPeaches/FocusFriends/assets/80427077/61da4c28-c665-4fdf-86a7-e4164dd490cc)
+
+#### Backend implementation
+- The users are then able to be modified and have authorization added if needed via Auth0 GUI on their webpage.
+- This is also where metadata can be stored and accessed for users
+![image](https://github.com/ChrispyPeaches/FocusFriends/assets/80427077/e57f5cfd-a9fb-429c-b0d3-54280007c897)
+
+### Purpose of sign in
+- To be implemented -> All features will be locked behind the user sign in to properly keep track of data for social feature implementation.
+- Users without an account will not be able to access any features besides the basic timer. 
+- Authorization allows us to check which features users have unlocked 
