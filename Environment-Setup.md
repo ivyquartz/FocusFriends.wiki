@@ -8,3 +8,6 @@
     ![image](https://github.com/ChrispyPeaches/FocusFriends/assets/26045099/0fbfc01e-19cc-4c11-bbfd-a70c330c450c)
 5. Follow the [Build Your First .NET MAUI App Guide](https://learn.microsoft.com/en-us/dotnet/maui/get-started/first-app?view=net-maui-8.0&tabs=vswin&pivots=devices-android) starting with the first step dealing with the Android Emulator
 6. Follow the guide in the Entity Framework Core documentation page to create a FocusAPI database
+7. If you have Container Tools for Visual Studio installed go to the Tools tab > Settings > Container Tools > Single Project > Debugging
+    - Set the "Run a service in container to enable Hot Reload" to False
+    - This fixes an issue with running the FocusApp.Client and looks to be a bug in Visual Studio
