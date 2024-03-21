@@ -34,6 +34,7 @@
 
 # FocusFriends Backend Implementation
 - After using the Auth0 authentication, the user's data is then saved to the FocusFriends backend server, and retreived via API calls.
+
 ![UserLoginFlow drawio](https://github.com/ChrispyPeaches/FocusFriends/assets/63073663/c952f7a8-a41a-4843-b59f-73c8ed0bcc49)
 
 
