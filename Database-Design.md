@@ -7,7 +7,7 @@
 
 <details><summary><h3>EER Diagram</h3></summary>
 
-![Base Schema drawio](https://github.com/ChrispyPeaches/FocusFriends/assets/26045099/abedc35b-4d0b-43d1-918d-abe2fb620bb9)
+![baseSchema drawio](https://github.com/ChrispyPeaches/FocusFriends/assets/26045099/5d71f60a-baa4-47fa-8cfc-10ee4bf042f3)
 
 </details>
 
