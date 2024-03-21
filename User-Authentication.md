@@ -32,6 +32,11 @@
 
 ![image](https://github.com/ChrispyPeaches/FocusFriends/assets/80427077/e57f5cfd-a9fb-429c-b0d3-54280007c897)
 
+# FocusFriends Backend Implementation
+- After using the Auth0 authentication, the user's data is then saved to the FocusFriends backend server, and retreived via API calls.
+![UserLoginFlow drawio](https://github.com/ChrispyPeaches/FocusFriends/assets/63073663/c952f7a8-a41a-4843-b59f-73c8ed0bcc49)
+
+
 # Purpose of sign in
 - To be implemented -> All features will be locked behind the user sign in to properly keep track of data for social feature implementation.
 - Users without an account will not be able to access any features besides the basic timer. 
