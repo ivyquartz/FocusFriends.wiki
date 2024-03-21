@@ -3,7 +3,7 @@
 When developing locally, ensure the API:
 
 1. Is using the HTTPS protocol, and
-2. Is deployed at "http://localhost:5223"
+2. Is deployed at "https://localhost:5223"
 
 The API uses the "localhost" url in order to match the host name in the auto-generated self-signed SSL certificate required for HTTPS connections.
 
