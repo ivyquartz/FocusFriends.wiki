@@ -17,6 +17,7 @@ AndroidManifest configuration to facilitate HTTP communication:
 ## Best Practices for Consuming API on MAUI Pages
 
 The event methods used internally by MAUI may be overridden to allow for calls to the API. These methods are inherited from the "ContentPage" class.
+- See the "Performance Tips" section of the documentation for details on how to offload API calls off of the main (UI) thread
 
 For example, the "OnAppearing" method can be overridden to allow custom code to run once the page appears. Methods like these will be our "hooks" into consuming information from the API upon events within the application.
 
