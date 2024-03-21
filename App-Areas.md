@@ -16,6 +16,28 @@ The API's "GetAllShopItems" endpoint serves the information needed to populate t
 
 <details><summary>
 
+# Mindfulness
+</summary>
+
+## Focus Session Ratings
+The API's /Sync/MindfulnessTips endpoint takes in a list of the ids of the tips that the mobile database currently has stored, compares the list to the tips that the API has in its database, and sends back a list of tips that the API had, but the mobile database didn't.
+
+## Mindfulness Tips on Startup
+When the app initially shows the timer page, a popup will appear to show the user a mindfulness tip
+- The user will be able to enable/disable this with a setting, which will be enabled by default
+
+## Session Rating
+When the user completes a focus session, they will be greeted with a popup that asks them to rate the session.
+
+If they do rate the session, they will be shown a mindfulness tip.
+- The tip that is shown depends on the rating the user gave the session.
+- So if the user rates the session as bad, they will be shown a tip that is meant to help in a more stressful situation.
+- Similarly, if the user rates the session as good, they'll be shown a tip that is tailored for a less stressful situation.
+
+</details>
+
+<details><summary>
+
 # Sync
 </summary>
 
