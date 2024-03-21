@@ -5,7 +5,9 @@ When developing locally, ensure the API:
 1. Is using the HTTPS protocol, and
 2. Is deployed at "http://localhost:5223"
 
-Within the FocusApp, the connection to the FocusAPI is configured in `MauiProgram.cs` under the `RegisterRefitClient` method. This method configures an HttpClient in the service collection with the help of some http helper extensions in the case of a local FocusAPI. It also supports connection to a remotely deployed FocusAPI when not in debug mode.
+The API uses the "localhost" url in order to match the host name in the auto-generated self-signed SSL certificate required for HTTPS connections.
+
+Within the FocusApp, the connection to the FocusAPI is configured in `MauiProgram.cs` under the `RegisterRefitClient` method. This method configures an HttpClient in the service collection with the help of some HTTP helper extensions in the case of a local FocusAPI. It also supports connection to a remotely deployed FocusAPI when not in debug mode.
 
 ## Best Practices for Consuming API on MAUI Pages
 
