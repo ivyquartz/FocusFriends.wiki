@@ -11,6 +11,17 @@ The API's "GetAllShopItems" endpoint serves the information needed to populate t
 - Price
 - Image
 
+- Shop Item Persistence
+  - When a user navigates to the shop screen, and their local DB is populated with the shop items, they will pull the shop items from the local DB as opposed to the server DB.
+
+- User Item Persistence
+  - When a user purchases an item from the shop, the item is stored in the local database as well as the server database, and the user's balance is updated in both databases as well.
+
+Diagram of the persistence flows:
+
+![ShopItemFlow drawio](https://github.com/ChrispyPeaches/FocusFriends/assets/63073663/6d73534e-d344-4c0d-8a6a-602dc2aa13ab)
+
+
 </details>
 
 
