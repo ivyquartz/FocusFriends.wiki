@@ -37,8 +37,16 @@
 
 ![UserLoginFlow drawio](https://github.com/ChrispyPeaches/FocusFriends/assets/63073663/c952f7a8-a41a-4843-b59f-73c8ed0bcc49)
 
-
 # Purpose of sign in
 - To be implemented -> All features will be locked behind the user sign in to properly keep track of data for social feature implementation.
 - Users without an account will not be able to access any features besides the basic timer. 
 - Authorization allows us to check which features users have unlocked 
+
+# Skipping Authentication
+If a user chooses to use the app without signing in, they will be unable to access the shop and social pages. This is enforced via a popup that cannot be dismissed by a click, and will force the user to choose between going to the timer page, or logging in. 
+
+Image atteched:
+
+<img width="293" alt="image" src="https://github.com/ChrispyPeaches/FocusFriends/assets/63073663/ffc062bc-df83-4c7c-94d7-04fed5aa04a8">
+
+If the user selects "No thanks!"m they are brought to the timer page. If the user selects "Log in / Sign up!", they are brought to the login page.
