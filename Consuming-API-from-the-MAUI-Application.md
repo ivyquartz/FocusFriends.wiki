@@ -9,6 +9,8 @@ The API uses the "localhost" url in order to match the host name in the auto-gen
 
 Within the FocusApp, the connection to the FocusAPI is configured in `MauiProgram.cs` under the `RegisterRefitClient` method. This method configures an HttpClient in the service collection with the help of some HTTP helper extensions in the case of a local FocusAPI. It also supports connection to a remotely deployed FocusAPI when not in debug mode.
 
+The helper extensions are located in `FocusApp.Client.DevHttp.DevHttpHelperExtensions.cs`. These helper methods facilitate a connection to a locally deployed HTTPS FocusAPI with android specific functions.
+
 ## Best Practices for Consuming API on MAUI Pages
 
 The event methods used internally by MAUI may be overridden to allow for calls to the API. These methods are inherited from the "ContentPage" class.
