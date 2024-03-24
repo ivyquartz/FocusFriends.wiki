@@ -3,6 +3,8 @@ The TEST environment runs on a self-hosted machine running [Portainer](https://d
 - The machine runs two Docker Stacks:
     1. focusapi
     2. porkbun-ddns
+- The machine hosts a volume for the API database to have persistant storage between deployments
+    1. focusapidb_data
 
 ### FocusApi
 The FocusApi stack uses the `docker-compose.yml` file in the `FocusFriends` repo's base folder to construct a stack of containers.
