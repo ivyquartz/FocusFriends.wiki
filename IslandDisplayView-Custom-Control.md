@@ -59,11 +59,11 @@ new IslandDisplayView()
 }
 .Bind(
     IslandDisplayView.IslandProperty,
-    getter: static (User authService) => authService.SelectedIsland)
+    getter: static (IAuthenticationService authService) => authService.SelectedIsland)
 .Bind(
     IslandDisplayView.PetProperty,
-    getter: static (User authService) => authService.SelectedPet)
+    getter: static (IAuthenticationService authService) => authService.SelectedPet)
 .Bind(
     IslandDisplayView.DecorProperty,
-    getter: static (User authService) => authService.SelectedFurniture),
+    getter: static (IAuthenticationService authService) => authService.SelectedFurniture),
 ```
