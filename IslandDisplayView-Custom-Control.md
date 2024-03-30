@@ -32,8 +32,12 @@ The `IslandDisplayView` class is a view control inheriting the Maui `Grid` class
 
 - The pet and decor item each have a container to which they're constrained. If a width or height is requested outside of this range, the content of the picture will not exceed the size of the bounds, but it wont appear as sitting on the island as intended.
   - The image below depict the containers for each item.
+  - The red area is the are that the entire control is taking up in this specific instance.
   - The teal area is the container for the pet and the yellow container for the decor item.
   - The green and blue boxes depict the actual area that the specific decor item and pet in the screenshot take up.
+
+<img width="300px" src="https://github.com/ChrispyPeaches/FocusFriends/assets/26045099/6b2ee01b-a815-4bf5-9f23-e52d8a298374" alt="">
+
 
 ## Examples
 
