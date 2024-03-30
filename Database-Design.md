@@ -7,7 +7,7 @@
 
 <details><summary><h3>EER Diagram</h3></summary>
 
-![baseSchema drawio](https://github.com/ChrispyPeaches/FocusFriends/assets/26045099/5d71f60a-baa4-47fa-8cfc-10ee4bf042f3)
+![BaseSchema drawio](https://github.com/ChrispyPeaches/FocusFriends/assets/26045099/5ce915ca-d2d0-43b1-beb1-f8b3183afa54)
 
 </details>
 
@@ -67,12 +67,6 @@ Same as base
 </details>
 
 <details><summary><h2>FocusApp</h2></summary>
-
-<details><summary><h3>EER Diagram</h3></summary>
-
-![FocusAppSchema drawio](https://github.com/ChrispyPeaches/FocusFriends/assets/26045099/c700fd4c-e33b-4d8e-9891-fde0f9d09dfa)
-
-</details>
 
 <details><summary><h3>Difference from Base Schema</h3></summary>
 
