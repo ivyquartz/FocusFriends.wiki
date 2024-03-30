@@ -36,7 +36,7 @@ The `IslandDisplayView` class is a view control inheriting the Maui `Grid` class
   - The teal area is the container for the pet and the yellow container for the decor item.
   - The green and blue boxes depict the actual area that the specific decor item and pet in the screenshot take up.
 
-<img width="300px" src="https://github.com/ChrispyPeaches/FocusFriends/assets/26045099/6b2ee01b-a815-4bf5-9f23-e52d8a298374" alt="">
+<img width="300px" src="https://github.com/ChrispyPeaches/FocusFriends/assets/26045099/3a71cb64-998d-459b-a3d1-089e43ce576b" alt="">
 
 
 ## Examples
