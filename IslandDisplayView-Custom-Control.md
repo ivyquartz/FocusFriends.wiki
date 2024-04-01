@@ -29,7 +29,7 @@ The `IslandDisplayView` class is a view control inheriting the Maui `Grid` class
 - **Description:** Initializes a new instance of the `IslandDisplayView` class. Sets up binding for the island, decor, and pet images displayed to be updated when the binded values are changed.
 
 ## Remarks
-
+- The HeightRequest properties of the Pet and Decor classes correspond to the "device-independent" units of height that will be requested for displaying each item on this page
 - The pet and decor item each have a container to which they're constrained. If a width or height is requested outside of this range, the content of the picture will not exceed the size of the bounds, but it wont appear as sitting on the island as intended.
   - The image below depict the containers for each item.
   - The red area is the are that the entire control is taking up in this specific instance.
