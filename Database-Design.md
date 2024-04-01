@@ -50,11 +50,15 @@
 
 ![image](https://github.com/ChrispyPeaches/FocusFriends/assets/80427077/c058a3d0-0966-4add-b91b-43d0b680c5f5)
 
-#### UserFriends
+#### Friendship
 
-- Cloud DB component that records each user that is connected, status of friendship, and friends with the current user
+- There is 1 entry per user-friend relationship.
+- So say we have two users. One is the inviter, the other is the invitee. 
 
-![image](https://github.com/ChrispyPeaches/FocusFriends/assets/80427077/b796c208-c84a-4589-aae7-0927227a5526)
+- The inviter will always be in the UserId column and the invitee will always be in the friendid column. 
+- Then the status denotes whether or not the invitee has accepted the request
+
+![image](https://github.com/ChrispyPeaches/FocusFriends/assets/26045099/d38f6130-6d6d-4de9-8b87-a2a87e938589)
 
 </details>
 
