@@ -12,6 +12,9 @@ The timer switches between focus mode and break mode.
 ### User Session Tracking
 - Whenever a focus session is completed, if the user is logged in, it'll track the session on the API and the mobile database.
 
+### Currency Earned
+Currently the rate of currency is 1 coin / minute
+
 # Island & Pet Display
 The timer screen offers motivation with a pet and an island, this shows the user's currently selected pet and island through an IslandDisplayView control.
 
