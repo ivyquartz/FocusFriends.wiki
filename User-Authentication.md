@@ -11,11 +11,12 @@
 ## Frontend implementation
 - The once the app is launched, the user is prompted with a page that says "Login/Signup" or the option to skip this process and "Continue without Login"
 
-![image](https://github.com/ChrispyPeaches/FocusFriends/assets/80427077/d8a0977a-d5ee-4f5e-a55b-141201fdfa19)
+<img width="293" alt="image" src="https://github.com/ChrispyPeaches/FocusFriends/assets/80427077/d8a0977a-d5ee-4f5e-a55b-141201fdfa19">
+
 - Once the user taps on "Login/Setup", Auth0 redirects the users to a webpage for authentication.
 - The user is able to use Email/Password authentication, or Google SSO.
 
-![image](https://github.com/ChrispyPeaches/FocusFriends/assets/80427077/61da4c28-c665-4fdf-86a7-e4164dd490cc)
+<img width="293" alt="image" src="https://github.com/ChrispyPeaches/FocusFriends/assets/80427077/61da4c28-c665-4fdf-86a7-e4164dd490cc">
 
 ## Backend implementation
 - Domain, ClientID, and scope are all declared in MAUI program
@@ -35,7 +36,12 @@
 # FocusFriends Backend Implementation
 - After using the Auth0 authentication, the user's data is then saved to the FocusFriends backend server, and retreived via API calls.
 
-![UserLoginFlow drawio](https://github.com/ChrispyPeaches/FocusFriends/assets/63073663/c952f7a8-a41a-4843-b59f-73c8ed0bcc49)
+![User Login Page Paths drawio editable drawio file.svg](https://github.com/ChrispyPeaches/FocusFriends/assets/26045099/51953f13-d26b-4539-8807-5fe0740cd541)
+
+![GetUserLogin Mediatr Feature editable drawio file.svg](https://github.com/ChrispyPeaches/FocusFriends/assets/26045099/742c4f27-1af7-4a94-8166-efbb0d72f2cc)
+
+![Tab Navigation Flow  editable drawio file.svg](https://github.com/ChrispyPeaches/FocusFriends/assets/26045099/3f1eb714-658b-4607-b9b1-d8b9c2a1a442)
+
 
 # Purpose of sign in
 - To be implemented -> All features will be locked behind the user sign in to properly keep track of data for social feature implementation.
