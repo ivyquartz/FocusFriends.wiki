@@ -20,6 +20,19 @@ Diagram of the persistence flows:
 
 </details>
 
+<details><summary><h1>Social</h1></summary>
+
+The social page is where users can view their added friends and add new ones. They can also access a popup interface by tapping their profile picture in the top right corner.
+
+The social page is formatted in a grid, with the friends list making up the majority of the content.
+
+Users can access a menu to add friends via a button in the top center of the page. This popup opens a menu containing an entry where users can enter their friend's email address to send them a friend request. They can cancel this request via a list of pending friend requests below the entry. The receiver of the friend request can choose to accept or reject the request. The friends list is updated automatically.
+
+The API's "GetAllFriends" and "GetAllFriendRequests" endpoints serve the information needed to populate their respective lists.
+
+The API also contains endpoints for the creation, acceptance, and deletion of friend relationships in the database.
+
+</details>
 
 <details><summary>
 
