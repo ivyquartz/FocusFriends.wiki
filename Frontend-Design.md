@@ -38,6 +38,7 @@ protected override async void OnAppearing()
 # Pages
 - **`AppShell.cs`** holds the navigation and enables Hot Reload functionality for the application.
     - Tab navigation is handled by SimpleToolKit.SimpleShell with a `RootPageContainer` holding the navigation host and tab buttons
+- All pages that show the tab bar should have a row at the bottom of the height defined in the `Consts.cs` `TabBarHeight` property
 
 # Page Transitions
 - Tabbar transitions are set in `AppShell.cs`. Transitions to a page using a button are set in the button's onclick function.
