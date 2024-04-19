@@ -18,6 +18,23 @@ Below is an example of defining 4 rows (One 80 unit high row and 3 evenly sized 
 To bind data to a listview in C# Markup, we must define our ItemSource and our DataTemplate outside of the ListView element and bind our properties there.
 
 See the Social View in application for example
+
+## Showing/Hiding the Tab Bar
+Every page inheriting `BasePage.cs` will ensure the tab bar is shown when the page is appearing unless:
+To hide the tab bar on a page: 
+1. Override the `OnAppearing()` method
+2. Ensure it doesn't call `base.OnAppearing()` (or if it needs to, call it before writing the line mentioned below)
+3. It calls `AppShell.SetTabBarIsVisible(false);`
+Example:
+```
+protected override async void OnAppearing()
+{
+    await AppShell.Current.SetTabBarIsVisible(false);
+}
+```
+
+
+
 # Pages
 - **`AppShell.cs`** holds the navigation and enables Hot Reload functionality for the application.
     - Tab navigation is handled by SimpleToolKit.SimpleShell with a `RootPageContainer` holding the navigation host and tab buttons
