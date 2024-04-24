@@ -20,6 +20,8 @@ Diagram of the persistence flows:
 
 </details>
 
+---
+
 <details><summary><h1>Social</h1></summary>
 
 The social page is where users can view their added friends and add new ones. They can also access a popup interface by tapping their profile picture in the top right corner.
@@ -32,7 +34,48 @@ The API's "GetAllFriends" and "GetAllFriendRequests" endpoints serve the informa
 
 The API also contains endpoints for the creation, acceptance, and deletion of friend relationships in the database.
 
+<details><summary><h2>Badges Page</h2></summary>
+
+The Badges Page allows users to view all the available badges to unlock. If the user taps on a badge, a popup will appear and the select state will depend if it is already selected 
+
+## Screenshots
+### Badges Page
+![BadgePage](https://github.com/ChrispyPeaches/FocusFriends/assets/80427077/13ebbdba-2010-4910-9137-00c8b8486782)
+
+
+### Selectable Badge (Popup)
+![SelectableBadge](https://github.com/ChrispyPeaches/FocusFriends/assets/80427077/90037d4d-b09f-4b2d-a0e4-69e7158038f6)
+
+
+### Selected Badge (Popup)
+![SelectedBadge](https://github.com/ChrispyPeaches/FocusFriends/assets/80427077/ca96724b-bb89-40ca-a71e-89163ca98d1b)
+
+
+### Locked Badge (Popup)
+![LockedBadge](https://github.com/ChrispyPeaches/FocusFriends/assets/80427077/330fb026-0bb0-4bc2-b10f-a4e9c62a4623)
+
+
+### Badge Checkmark
+![BadgeCheckmark](https://github.com/ChrispyPeaches/FocusFriends/assets/80427077/cf1a475b-0e0a-40ef-9c69-f7ef3b94ea90)
+
 </details>
+
+<details><summary><h2>Pets Page</h2></summary>
+enter data here
+</details>
+
+<details><summary><h2>Islands Page</h2></summary>
+enter data here
+</details>
+
+
+<details><summary><h2>Decor Page</h2></summary>
+enter data here
+</details>
+
+</details>
+
+---
 
 <details><summary>
 
@@ -55,6 +98,8 @@ If they do rate the session, they will be shown a mindfulness tip.
 - Similarly, if the user rates the session as good, they'll be shown a tip that is tailored for a less stressful situation.
 
 </details>
+
+---
 
 <details><summary>
 
