@@ -61,16 +61,15 @@ The Badges Page allows users to view all the available badges to unlock. If the 
 </details>
 
 <details><summary><h2>Pets Page</h2></summary>
-enter data here
+The Pets Page allows users to view all their purchased pets. When the user taps on a pet, they will select it and it will be displayed on their island.
+</details>
+
+<details><summary><h2>Decor Page</h2></summary>
+The Decor Page allows users to view all their purchased decor. When the user taps on a piece of decor, they will select it and it will be displayed on their island. Users can also select the none option to display no decor on their island.
 </details>
 
 <details><summary><h2>Islands Page</h2></summary>
-enter data here
-</details>
-
-
-<details><summary><h2>Decor Page</h2></summary>
-enter data here
+The Islands Page allows users to view all their purchased islands. When the user taps on an island, they will select it and it will be displayed on the timer page
 </details>
 
 </details>
