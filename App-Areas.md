@@ -60,6 +60,8 @@ The Badges Page allows users to view all the available badges to unlock. If the 
 
 </details>
 
+The following item pages each possess methods for fetching and selecting the user's owned items. The fetch methods simply query the local database in the corresponding user item table. The selection methods update the user's selected item column in local and api databases. It also updates the authentication service so the change is reflected in the active session.
+
 <details><summary><h2>Pets Page</h2></summary>
 The Pets Page allows users to view all their purchased pets. When the user taps on a pet, they will select it and it will be displayed on their island.
 </details>
