@@ -1,14 +1,15 @@
 # Coding Standards
-### Page/View Layout
-- The app's views and pages will largely have a Grid layout unless a special case arises
 
 # Processes
-### Github Projects & Issues
+### Task Management
 - Each userstory is created as a Github issue
-- Team members update issues' statuses as they're working on them
+- Each userstory is recorded in the sprint planning spradsheet on Google Sheets
+- Team members update Github issues' statuses throughout the sprint
+- Team members update spreadsheet hours throughout the sprint
 
 ### Pull Requests
-- A pull request must be approved by two other team members 
+- Must be approved by two other team members
+- Must pass the build checks for both the API and the mobile app
 
 ### Standup
 - Each team member records their updates in the Discord's #progressupdates text channel
