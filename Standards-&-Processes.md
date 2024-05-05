@@ -27,7 +27,7 @@
 - **feature branches** - An individual feature branch is generally created for every issue/userstory
     - Created/branched from **develop**
 
-[Gitflow Diagram Draw.io file](https://github.com/ChrispyPeaches/FocusFriends/files/13867808/FocusFriends.Gitflow.Diagram.zip)
+[Gitflow Diagram Draw.io file](https://github.com/ChrispyPeaches/FocusFriends/assets/26045099/e585305d-664f-4374-b087-606d6776724b)
 
 ![FocusFriends Gitflow Diagram drawio](https://github.com/ChrispyPeaches/FocusFriends/assets/26045099/e585305d-664f-4374-b087-606d6776724b)
 
