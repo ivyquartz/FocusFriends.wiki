@@ -1,5 +1,3 @@
-# Coding Standards
-
 # Processes
 ### Task Management
 - Each userstory is created as a Github issue
