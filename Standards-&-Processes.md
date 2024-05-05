@@ -27,9 +27,11 @@
 - **feature branches** - An individual feature branch is generally created for every issue/userstory
     - Created/branched from **develop**
 
-[Gitflow Diagram Draw.io file](https://github.com/ChrispyPeaches/FocusFriends/assets/26045099/e585305d-664f-4374-b087-606d6776724b)
+[FocusFriends Gitflow Diagram.zip]()
 
-![FocusFriends Gitflow Diagram drawio](https://github.com/ChrispyPeaches/FocusFriends/assets/26045099/e585305d-664f-4374-b087-606d6776724b)
+[Gitflow Diagram Draw.io file](https://github.com/ChrispyPeaches/FocusFriends/files/15213874/FocusFriends.Gitflow.Diagram.zip)
+
+![FocusFriends Gitflow Diagram drawio](https://github.com/ChrispyPeaches/FocusFriends/assets/26045099/51168323-6de2-430c-af12-f2a2434f86f9)
 
 ### End of Sprint Routine
 - The day before a retrospective
